@@ -1,10 +1,10 @@
 {
-  "updatedAt": "2026-11-29T21:30:56.849Z",
+  "updatedAt": "2026-12-01T04:20:17.473Z",
   "source": "drhorton-public",
   "builder": "drhorton",
   "adapter": "drhorton-public",
-  "publicUpdatedAt": "2026-11-29T21:30:56.849Z",
-  "photoCount": 89,
+  "publicUpdatedAt": "2026-12-01T04:20:17.473Z",
+  "photoCount": 85,
   "communities": [
     {
       "slug": "autumn-glen",
@@ -353,7 +353,7 @@
       "slug": "derby-creek",
       "name": "Derby Creek",
       "address": "7665 SW 46th Court, Ocala, FL 34474",
-      "availableCount": 6,
+      "availableCount": 5,
       "lowestPrice": 255990,
       "highestPrice": 271965,
       "beds": [
@@ -361,26 +361,6 @@
         4
       ],
       "lots": [
-        {
-          "lot": "21",
-          "address": "7853 SW 46th Court",
-          "plan": "",
-          "price": 261990,
-          "priceLabel": "$261,990",
-          "beds": 4,
-          "homeSlug": "7853-sw-46th-court",
-          "sourceUrl": "https://www.drhorton.com/florida/west-central-florida/ocala/derby-creek/qmis/7853-sw-46th-court",
-          "baths": "2",
-          "sqft": "1,560",
-          "story": "1",
-          "garage": "1",
-          "photo": "https://www.drhorton.com/-/media/drhorton/productcatalog/347-ocala/97508-winding-oaks/975080000-derby-creek-40s-exp/e312/0021-7853-sw-46th-court/1560_e312_cameron_ele_c_cs6_cropped.jpg?iar=1&sc=1&thn=1&w=425&rev=99cac8c93fe44c939509437060f6f48c&hash=FFEAD8B5E8F75DF95FB9A3535BCAF495",
-          "photos": [
-            "https://www.drhorton.com/-/media/drhorton/productcatalog/347-ocala/97508-winding-oaks/975080000-derby-creek-40s-exp/e312/0021-7853-sw-46th-court/1560_e312_cameron_ele_c_cs6_cropped.jpg?iar=1&sc=1&thn=1&w=425&rev=99cac8c93fe44c939509437060f6f48c&hash=FFEAD8B5E8F75DF95FB9A3535BCAF495"
-          ],
-          "incentive": 9975,
-          "incentiveLabel": "(9,975)"
-        },
         {
           "lot": "15",
           "address": "7805 SW 46th Court",
@@ -524,7 +504,7 @@
       "slug": "emerson-pointe",
       "name": "Emerson Pointe",
       "address": "3428 NE 21st Court Road, Ocala, FL 34479",
-      "availableCount": 9,
+      "availableCount": 8,
       "lowestPrice": 269070,
       "highestPrice": 317990,
       "beds": [
@@ -623,24 +603,6 @@
           "photo": "https://www.drhorton.com/-/media/drhorton/productcatalog/347-ocala/34781-emerson-pointe/347810000-emerson-pointe-40s-exp/3eeb/0009-2158-ne-28th-lane/elston-h-8ft-gen3-elev_ind.jpg?iar=1&sc=1&thn=1&w=425&rev=f2ceae2b7f2c46a08591a1a514c62542&hash=916D60B9456B8DB13C2FFAB7B19FC010",
           "photos": [
             "https://www.drhorton.com/-/media/drhorton/productcatalog/347-ocala/34781-emerson-pointe/347810000-emerson-pointe-40s-exp/3eeb/0009-2158-ne-28th-lane/elston-h-8ft-gen3-elev_ind.jpg?iar=1&sc=1&thn=1&w=425&rev=f2ceae2b7f2c46a08591a1a514c62542&hash=916D60B9456B8DB13C2FFAB7B19FC010"
-          ]
-        },
-        {
-          "lot": "101",
-          "address": "2170 NE 28th Place",
-          "plan": "",
-          "price": 279990,
-          "priceLabel": "$279,990",
-          "beds": 4,
-          "homeSlug": "2170-ne-28th-place",
-          "sourceUrl": "https://www.drhorton.com/florida/west-central-florida/ocala/emerson-pointe/qmis/2170-ne-28th-place",
-          "baths": "2",
-          "sqft": "1,498",
-          "story": "1",
-          "garage": "2",
-          "photo": "https://www.drhorton.com/-/media/drhorton/productcatalog/347-ocala/34781-emerson-pointe/974660000-emerson-pointe-50s-exp/e407/0048-2170-ne-28th-place/2fl_west-florida_drh_express-series_freeport-b.jpg?iar=1&sc=1&thn=1&w=425&rev=40b0c7a2fa7743b7a501b63c77928ca6&hash=1140E42FDE42D970023A916CDD61BA5B",
-          "photos": [
-            "https://www.drhorton.com/-/media/drhorton/productcatalog/347-ocala/34781-emerson-pointe/974660000-emerson-pointe-50s-exp/e407/0048-2170-ne-28th-place/2fl_west-florida_drh_express-series_freeport-b.jpg?iar=1&sc=1&thn=1&w=425&rev=40b0c7a2fa7743b7a501b63c77928ca6&hash=1140E42FDE42D970023A916CDD61BA5B"
           ]
         },
         {
@@ -888,7 +850,7 @@
       "slug": "marion-oaks-spot-lots",
       "name": "Marion County Spot Lots",
       "address": "272 Marion Oaks Course, Ocala, FL 34473",
-      "availableCount": 9,
+      "availableCount": 8,
       "lowestPrice": 310990,
       "highestPrice": 339990,
       "beds": [
@@ -1006,24 +968,6 @@
           ]
         },
         {
-          "lot": "30",
-          "address": "2982 SW 165th Street Rd",
-          "plan": "",
-          "price": 324990,
-          "priceLabel": "$324,990",
-          "beds": 4,
-          "homeSlug": "2982-sw-165th-street-rd",
-          "sourceUrl": "https://www.drhorton.com/florida/west-central-florida/ocala/marion-spot-lots/qmis/2982-sw-165th-street-rd",
-          "baths": "2",
-          "sqft": "1,828",
-          "story": "1",
-          "garage": "2",
-          "photo": "https://www.drhorton.com/-/media/drhorton/productcatalog/347-ocala/97431-marionspot-lots/974310000-marion-spot-lots/4ebb/0364-2982-sw-165th-street-rd/cali-d-gen3-elev_ind.jpg?iar=1&sc=1&thn=1&w=425&rev=bbecd7796bdc4e1d91cb1d645d7a64b6&hash=A629C0334C8AF4128F9682C578692B16",
-          "photos": [
-            "https://www.drhorton.com/-/media/drhorton/productcatalog/347-ocala/97431-marionspot-lots/974310000-marion-spot-lots/4ebb/0364-2982-sw-165th-street-rd/cali-d-gen3-elev_ind.jpg?iar=1&sc=1&thn=1&w=425&rev=bbecd7796bdc4e1d91cb1d645d7a64b6&hash=A629C0334C8AF4128F9682C578692B16"
-          ]
-        },
-        {
           "lot": "7",
           "address": "6862 SW 152nd Lane Rd",
           "plan": "",
@@ -1112,7 +1056,7 @@
       "slug": "mcginley-landing",
       "name": "McGinley Landing",
       "address": "13226 SW 56th Court Road, Ocala, FL 34473",
-      "availableCount": 9,
+      "availableCount": 8,
       "lowestPrice": 265965,
       "highestPrice": 314965,
       "beds": [
@@ -1229,24 +1173,6 @@
           "photo": "https://www.drhorton.com/-/media/drhorton/productcatalog/347-ocala/97484-mcginley-landing/974840000-mcginley-landing/e406/0118-5706-sw-130th-lane/archer-a-8ft-siding-gen3-elev_ind_2.jpg?iar=1&sc=1&thn=1&w=425&rev=a9d21bcba6e1481caa7ee973f02cee7a&hash=991D2865B3B5D961BED18228EB8EACE9",
           "photos": [
             "https://www.drhorton.com/-/media/drhorton/productcatalog/347-ocala/97484-mcginley-landing/974840000-mcginley-landing/e406/0118-5706-sw-130th-lane/archer-a-8ft-siding-gen3-elev_ind_2.jpg?iar=1&sc=1&thn=1&w=425&rev=a9d21bcba6e1481caa7ee973f02cee7a&hash=991D2865B3B5D961BED18228EB8EACE9"
-          ]
-        },
-        {
-          "lot": "116",
-          "address": "5736 SW 130th Lane",
-          "plan": "",
-          "price": 274990,
-          "priceLabel": "$274,990",
-          "beds": 4,
-          "homeSlug": "5736-sw-130th-lane",
-          "sourceUrl": "https://www.drhorton.com/florida/west-central-florida/ocala/mcginley-landing/qmis/5736-sw-130th-lane",
-          "baths": "2",
-          "sqft": "1,498",
-          "story": "1",
-          "garage": "2",
-          "photo": "https://www.drhorton.com/-/media/drhorton/productcatalog/347-ocala/97484-mcginley-landing/974840000-mcginley-landing/e407/0116-5736-sw-130th-lane/1fl_west-florida_drh_express-series_freeport-a.jpg?iar=1&sc=1&thn=1&w=425&rev=57322303d6104775bbeb196eeb05a224&hash=FB3AA219C1250C8E2C7FD8E68316CC81",
-          "photos": [
-            "https://www.drhorton.com/-/media/drhorton/productcatalog/347-ocala/97484-mcginley-landing/974840000-mcginley-landing/e407/0116-5736-sw-130th-lane/1fl_west-florida_drh_express-series_freeport-a.jpg?iar=1&sc=1&thn=1&w=425&rev=57322303d6104775bbeb196eeb05a224&hash=FB3AA219C1250C8E2C7FD8E68316CC81"
           ]
         },
         {
