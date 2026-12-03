@@ -1,18 +1,18 @@
 {
-  "updatedAt": "2026-12-02T12:09:20.846Z",
+  "updatedAt": "2026-12-03T16:17:17.399Z",
   "source": "drhorton-public",
   "builder": "drhorton",
   "adapter": "drhorton-public",
-  "publicUpdatedAt": "2026-12-02T12:09:20.846Z",
-  "photoCount": 217,
+  "publicUpdatedAt": "2026-12-03T16:17:17.399Z",
+  "photoCount": 210,
   "communities": [
     {
       "slug": "abbott-park-aa",
       "name": "Abbott Park",
       "address": "8029 Sail Clover Lane, Zephyrhills, FL 33540",
-      "availableCount": 3,
+      "availableCount": 1,
       "lowestPrice": 286000,
-      "highestPrice": 315340,
+      "highestPrice": 286000,
       "beds": [
         4
       ],
@@ -36,42 +36,6 @@
           ],
           "incentive": 19990,
           "incentiveLabel": "(19,990)"
-        },
-        {
-          "lot": "49",
-          "address": "7590 Wheat Stone Dr",
-          "plan": "",
-          "price": 313990,
-          "priceLabel": "$313,990",
-          "beds": 4,
-          "homeSlug": "7590-wheat-stone-drive",
-          "sourceUrl": "https://www.drhorton.com/florida/tampa/zephyrhills/abbott-park-aa/qmis/7590-wheat-stone-drive",
-          "baths": "2",
-          "sqft": "1,828",
-          "story": "1",
-          "garage": "2",
-          "photo": "https://www.drhorton.com/-/media/drhorton/productcatalog/390-tampa/39331-abbott-park-aa/393320000-abbott-park-50s-exp/4ebb/0223-7590-wheat-stone-drive/fl_tampanorth_drhorton_calic_nocl.jpg?iar=1&sc=1&thn=1&w=425&rev=1c88e4a140484e53aaee0211facf27b6&hash=6201BD664B8C28DC9E052EA02706D354",
-          "photos": [
-            "https://www.drhorton.com/-/media/drhorton/productcatalog/390-tampa/39331-abbott-park-aa/393320000-abbott-park-50s-exp/4ebb/0223-7590-wheat-stone-drive/fl_tampanorth_drhorton_calic_nocl.jpg?iar=1&sc=1&thn=1&w=425&rev=1c88e4a140484e53aaee0211facf27b6&hash=6201BD664B8C28DC9E052EA02706D354"
-          ]
-        },
-        {
-          "lot": "46",
-          "address": "7618 Wheat Stone Dr",
-          "plan": "",
-          "price": 315340,
-          "priceLabel": "$315,340",
-          "beds": 4,
-          "homeSlug": "7618-wheat-stone-drive",
-          "sourceUrl": "https://www.drhorton.com/florida/tampa/zephyrhills/abbott-park-aa/qmis/7618-wheat-stone-drive",
-          "baths": "2",
-          "sqft": "1,828",
-          "story": "1",
-          "garage": "2",
-          "photo": "https://www.drhorton.com/-/media/drhorton/productcatalog/390-tampa/39331-abbott-park-aa/393320000-abbott-park-50s-exp/4ebb/0220-7618-wheat-stone-drive/fl_tampanorth_drhorton_calic_nocl.jpg?iar=1&sc=1&thn=1&w=425&rev=5faf48fd370440309fa434c2d2602694&hash=F55B4DE5B92151D09FB00676CC5B36D8",
-          "photos": [
-            "https://www.drhorton.com/-/media/drhorton/productcatalog/390-tampa/39331-abbott-park-aa/393320000-abbott-park-50s-exp/4ebb/0220-7618-wheat-stone-drive/fl_tampanorth_drhorton_calic_nocl.jpg?iar=1&sc=1&thn=1&w=425&rev=5faf48fd370440309fa434c2d2602694&hash=F55B4DE5B92151D09FB00676CC5B36D8"
-          ]
         }
       ],
       "models": [
@@ -484,21 +448,6 @@
           ]
         },
         {
-          "slug": "3327",
-          "name": "Sea Cliff",
-          "startingLabel": "Starting in the $512s",
-          "sourceUrl": "https://www.drhorton.com/florida/tampa/land-o-lakes/angeline/floor-plans/3327",
-          "beds": 4,
-          "baths": "3.5",
-          "sqft": "3,334",
-          "story": "2",
-          "garage": "2",
-          "photo": "https://www.drhorton.com/-/media/drhorton/productcatalog/784-tampa-north/39381-angeline/394630000-angeline-50s-drh/3327/cliff_elv_l_-_hw.jpg?as=1&w=425&rev=d302962e20c846f0ba8ee6d09ddcccdc&hash=2DE1CA5314BF826C5CCF7D377807B6BE",
-          "photos": [
-            "https://www.drhorton.com/-/media/drhorton/productcatalog/784-tampa-north/39381-angeline/394630000-angeline-50s-drh/3327/cliff_elv_l_-_hw.jpg?as=1&w=425&rev=d302962e20c846f0ba8ee6d09ddcccdc&hash=2DE1CA5314BF826C5CCF7D377807B6BE"
-          ]
-        },
-        {
           "slug": "3528",
           "name": "Talbot",
           "startingLabel": "Starting in the $531s",
@@ -526,6 +475,26 @@
         3
       ],
       "lots": [
+        {
+          "lot": "124",
+          "address": "10570 Gentle Rain Dr",
+          "plan": "",
+          "price": 250000,
+          "priceLabel": "$250,000",
+          "beds": 3,
+          "homeSlug": "10570-gentle-rain-drive",
+          "sourceUrl": "https://www.drhorton.com/florida/tampa/land-o-lakes/angeline-townhomes/qmis/10570-gentle-rain-drive",
+          "baths": "2.5",
+          "sqft": "1,464",
+          "story": "2",
+          "garage": "1",
+          "photo": "https://www.drhorton.com/-/media/drhorton/productcatalog/784-tampa-north/39465-angeline/394650000-angeline-ths/t20b/0232-10570-gentle-rain-drive/pearson_townhomes_ele_f_6_unit_1.jpg?iar=1&sc=1&thn=1&w=425&rev=5ecb39b7ae6c4f65805f0782cbc3ac3e&hash=AFAA874AF0EE5A08A57DEE297713AF07",
+          "photos": [
+            "https://www.drhorton.com/-/media/drhorton/productcatalog/784-tampa-north/39465-angeline/394650000-angeline-ths/t20b/0232-10570-gentle-rain-drive/pearson_townhomes_ele_f_6_unit_1.jpg?iar=1&sc=1&thn=1&w=425&rev=5ecb39b7ae6c4f65805f0782cbc3ac3e&hash=AFAA874AF0EE5A08A57DEE297713AF07"
+          ],
+          "incentive": 22990,
+          "incentiveLabel": "(22,990)"
+        },
         {
           "lot": "314",
           "address": "11169 Treasure Swale Way",
@@ -634,24 +603,6 @@
           "photo": "https://www.drhorton.com/-/media/drhorton/productcatalog/784-tampa-north/39465-angeline/394650000-angeline-ths/t20b/0233-10566-gentle-rain-drive/pearson_townhomes_ele_f_6_unit_1.jpg?iar=1&sc=1&thn=1&w=425&rev=4124c8a42d0441c3b3cd5733fffbf5f5&hash=EF4947C57957091EC3AB4BAAC3A1A3C5",
           "photos": [
             "https://www.drhorton.com/-/media/drhorton/productcatalog/784-tampa-north/39465-angeline/394650000-angeline-ths/t20b/0233-10566-gentle-rain-drive/pearson_townhomes_ele_f_6_unit_1.jpg?iar=1&sc=1&thn=1&w=425&rev=4124c8a42d0441c3b3cd5733fffbf5f5&hash=EF4947C57957091EC3AB4BAAC3A1A3C5"
-          ]
-        },
-        {
-          "lot": "124",
-          "address": "10570 Gentle Rain Dr",
-          "plan": "",
-          "price": 250000,
-          "priceLabel": "$250,000",
-          "beds": 3,
-          "homeSlug": "10570-gentle-rain-drive",
-          "sourceUrl": "https://www.drhorton.com/florida/tampa/land-o-lakes/angeline-townhomes/qmis/10570-gentle-rain-drive",
-          "baths": "2.5",
-          "sqft": "1,464",
-          "story": "2",
-          "garage": "1",
-          "photo": "https://www.drhorton.com/-/media/drhorton/productcatalog/784-tampa-north/39465-angeline/394650000-angeline-ths/t20b/0232-10570-gentle-rain-drive/pearson_townhomes_ele_f_6_unit_1.jpg?iar=1&sc=1&thn=1&w=425&rev=5ecb39b7ae6c4f65805f0782cbc3ac3e&hash=AFAA874AF0EE5A08A57DEE297713AF07",
-          "photos": [
-            "https://www.drhorton.com/-/media/drhorton/productcatalog/784-tampa-north/39465-angeline/394650000-angeline-ths/t20b/0232-10570-gentle-rain-drive/pearson_townhomes_ele_f_6_unit_1.jpg?iar=1&sc=1&thn=1&w=425&rev=5ecb39b7ae6c4f65805f0782cbc3ac3e&hash=AFAA874AF0EE5A08A57DEE297713AF07"
           ]
         },
         {
@@ -842,7 +793,7 @@
       "slug": "two-rivers---archer",
       "name": "Archer at Two Rivers",
       "address": "2274 Stratten Dr, Zephyrhills, FL 33541",
-      "availableCount": 12,
+      "availableCount": 10,
       "lowestPrice": 330000,
       "highestPrice": 550000,
       "beds": [
@@ -870,6 +821,26 @@
           ],
           "incentive": 41990,
           "incentiveLabel": "(41,990)"
+        },
+        {
+          "lot": "20",
+          "address": "2431 Bender Drive",
+          "plan": "",
+          "price": 330000,
+          "priceLabel": "$330,000",
+          "beds": 3,
+          "homeSlug": "2431-bender-drive",
+          "sourceUrl": "https://www.drhorton.com/florida/tampa/zephyrhills/two-rivers---archer/qmis/2431-bender-drive",
+          "baths": "2",
+          "sqft": "1,560",
+          "story": "1",
+          "garage": "2",
+          "photo": "https://www.drhorton.com/-/media/drhorton/productcatalog/784-tampa-north/39437-archer-at-two-rivers/394370000-archer-at-two-rivers-40s-exp/e302/0020-2431-bender-drive/allex_ii_-_mc.jpg?iar=1&sc=1&thn=1&w=425&rev=254e4a3dc12d4ffbb71326d28f94cfe4&hash=7091643E99D5C93596AB18B03863E862",
+          "photos": [
+            "https://www.drhorton.com/-/media/drhorton/productcatalog/784-tampa-north/39437-archer-at-two-rivers/394370000-archer-at-two-rivers-40s-exp/e302/0020-2431-bender-drive/allex_ii_-_mc.jpg?iar=1&sc=1&thn=1&w=425&rev=254e4a3dc12d4ffbb71326d28f94cfe4&hash=7091643E99D5C93596AB18B03863E862"
+          ],
+          "incentive": 15990,
+          "incentiveLabel": "(15,990)"
         },
         {
           "lot": "18",
@@ -905,24 +876,6 @@
           "photo": "https://www.drhorton.com/-/media/drhorton/productcatalog/784-tampa-north/39437-archer-at-two-rivers/394390000-archer-at-two-rivers-60s-drh/2795/0070-2407-hayrick-pass/camden_d_stone_cl_garage_hw.jpg?iar=1&sc=1&thn=1&w=425&rev=7a2dd4b368134b64b5a973cc2b4be56a&hash=AE90976E87EEA502224A9DD9402D8BEC",
           "photos": [
             "https://www.drhorton.com/-/media/drhorton/productcatalog/784-tampa-north/39437-archer-at-two-rivers/394390000-archer-at-two-rivers-60s-drh/2795/0070-2407-hayrick-pass/camden_d_stone_cl_garage_hw.jpg?iar=1&sc=1&thn=1&w=425&rev=7a2dd4b368134b64b5a973cc2b4be56a&hash=AE90976E87EEA502224A9DD9402D8BEC"
-          ]
-        },
-        {
-          "lot": "20",
-          "address": "2431 Bender Drive",
-          "plan": "",
-          "price": 330000,
-          "priceLabel": "$330,000",
-          "beds": 3,
-          "homeSlug": "2431-bender-drive",
-          "sourceUrl": "https://www.drhorton.com/florida/tampa/zephyrhills/two-rivers---archer/qmis/2431-bender-drive",
-          "baths": "2",
-          "sqft": "1,560",
-          "story": "1",
-          "garage": "2",
-          "photo": "https://www.drhorton.com/-/media/drhorton/productcatalog/784-tampa-north/39437-archer-at-two-rivers/394370000-archer-at-two-rivers-40s-exp/e302/0020-2431-bender-drive/allex_ii_-_mc.jpg?iar=1&sc=1&thn=1&w=425&rev=254e4a3dc12d4ffbb71326d28f94cfe4&hash=7091643E99D5C93596AB18B03863E862",
-          "photos": [
-            "https://www.drhorton.com/-/media/drhorton/productcatalog/784-tampa-north/39437-archer-at-two-rivers/394370000-archer-at-two-rivers-40s-exp/e302/0020-2431-bender-drive/allex_ii_-_mc.jpg?iar=1&sc=1&thn=1&w=425&rev=254e4a3dc12d4ffbb71326d28f94cfe4&hash=7091643E99D5C93596AB18B03863E862"
           ]
         },
         {
@@ -1031,42 +984,6 @@
           "photo": "https://www.drhorton.com/-/media/drhorton/productcatalog/390-tampa/39437-archer-at-two-rivers/394380000-archer-at-two-rivers-50s-drh/3129/0001-36309-hillridge-trail/fl_tampanorth_drhorton_holdenh.jpg?iar=1&sc=1&thn=1&w=425&rev=96b309c913ff497e8c2e3e5ddf07c2ca&hash=42FFCFDC367F1D89C49B97EB66F3DCD6",
           "photos": [
             "https://www.drhorton.com/-/media/drhorton/productcatalog/390-tampa/39437-archer-at-two-rivers/394380000-archer-at-two-rivers-50s-drh/3129/0001-36309-hillridge-trail/fl_tampanorth_drhorton_holdenh.jpg?iar=1&sc=1&thn=1&w=425&rev=96b309c913ff497e8c2e3e5ddf07c2ca&hash=42FFCFDC367F1D89C49B97EB66F3DCD6"
-          ]
-        },
-        {
-          "lot": "9",
-          "address": "36330 Hillridge Trail",
-          "plan": "",
-          "price": 517740,
-          "priceLabel": "$517,740",
-          "beds": 5,
-          "homeSlug": "36330-hillridge-trail",
-          "sourceUrl": "https://www.drhorton.com/florida/tampa/zephyrhills/two-rivers---archer/qmis/36330-hillridge-trail",
-          "baths": "3",
-          "sqft": "2,934",
-          "story": "2",
-          "garage": "2",
-          "photo": "https://www.drhorton.com/-/media/drhorton/productcatalog/390-tampa/39437-archer-at-two-rivers/394380000-archer-at-two-rivers-50s-drh/2924/0013-36330-hillridge-trail/fl_tampanorth_drhorton_hemingwayh_nocl.jpg?iar=1&sc=1&thn=1&w=425&rev=0beb2176eb2c4460aded194cc1d313e3&hash=BB3599DD5D86309E113974B215901084",
-          "photos": [
-            "https://www.drhorton.com/-/media/drhorton/productcatalog/390-tampa/39437-archer-at-two-rivers/394380000-archer-at-two-rivers-50s-drh/2924/0013-36330-hillridge-trail/fl_tampanorth_drhorton_hemingwayh_nocl.jpg?iar=1&sc=1&thn=1&w=425&rev=0beb2176eb2c4460aded194cc1d313e3&hash=BB3599DD5D86309E113974B215901084"
-          ]
-        },
-        {
-          "lot": "8",
-          "address": "36342 Hillridge Trail",
-          "plan": "",
-          "price": 493490,
-          "priceLabel": "$493,490",
-          "beds": 4,
-          "homeSlug": "36342-hillridge-trail",
-          "sourceUrl": "https://www.drhorton.com/florida/tampa/zephyrhills/two-rivers---archer/qmis/36342-hillridge-trail",
-          "baths": "3",
-          "sqft": "2,756",
-          "story": "2",
-          "garage": "2",
-          "photo": "https://www.drhorton.com/-/media/drhorton/productcatalog/390-tampa/39437-archer-at-two-rivers/394380000-archer-at-two-rivers-50s-drh/2767/0012-36342-hillridge-trail/fl_tampanorth_drhorton_coral_h_gableaccent_nocl.jpg?iar=1&sc=1&thn=1&w=425&rev=7b496287def24e58aecc8bf3368d8ed1&hash=1D8FCC75E0231CF88E9658B5FAA65F8F",
-          "photos": [
-            "https://www.drhorton.com/-/media/drhorton/productcatalog/390-tampa/39437-archer-at-two-rivers/394380000-archer-at-two-rivers-50s-drh/2767/0012-36342-hillridge-trail/fl_tampanorth_drhorton_coral_h_gableaccent_nocl.jpg?iar=1&sc=1&thn=1&w=425&rev=7b496287def24e58aecc8bf3368d8ed1&hash=1D8FCC75E0231CF88E9658B5FAA65F8F"
           ]
         }
       ],
@@ -1755,7 +1672,7 @@
       "slug": "brighton-park",
       "name": "Brighton Park",
       "address": "13141 Teton Ridge Ave, Hudson, FL 34669",
-      "availableCount": 6,
+      "availableCount": 5,
       "lowestPrice": 275000,
       "highestPrice": 300000,
       "beds": [
@@ -1765,24 +1682,24 @@
       ],
       "lots": [
         {
-          "lot": "3",
-          "address": "12035 Isle Royale Drive",
+          "lot": "87",
+          "address": "12196 Glacier Peak Ln",
           "plan": "",
-          "price": 280000,
-          "priceLabel": "$280,000",
+          "price": 300000,
+          "priceLabel": "$300,000",
           "beds": 5,
-          "homeSlug": "12035-isle-royale-drive",
-          "sourceUrl": "https://www.drhorton.com/florida/tampa/hudson/brighton-park/qmis/12035-isle-royale-drive",
+          "homeSlug": "12196-glacier-peak-lane",
+          "sourceUrl": "https://www.drhorton.com/florida/tampa/hudson/brighton-park/qmis/12196-glacier-peak-lane",
           "baths": "2",
           "sqft": "1,739",
           "story": "1",
           "garage": "1",
-          "photo": "https://www.drhorton.com/-/media/drhorton/productcatalog/784-tampa-north/39378-brighton-park/393780000-brighton-park/e313/0003-12035-isle-royale-drive/alford_ele_b.jpg?iar=1&sc=1&thn=1&w=425&rev=8a7ea6b6114549f7a939b76823c1858e&hash=8C23E604C522904FEB9C006FCD8299F9",
+          "photo": "https://www.drhorton.com/-/media/drhorton/productcatalog/784-tampa-north/39378-brighton-park/393780000-brighton-park/e313/0087-12196-glacier-peak-lane/alford_ele_b.jpg?iar=1&sc=1&thn=1&w=425&rev=952a1ae1cb684463b6f49dd462188747&hash=473BD5932EC2A84C0F2C62BFBCE75A51",
           "photos": [
-            "https://www.drhorton.com/-/media/drhorton/productcatalog/784-tampa-north/39378-brighton-park/393780000-brighton-park/e313/0003-12035-isle-royale-drive/alford_ele_b.jpg?iar=1&sc=1&thn=1&w=425&rev=8a7ea6b6114549f7a939b76823c1858e&hash=8C23E604C522904FEB9C006FCD8299F9"
+            "https://www.drhorton.com/-/media/drhorton/productcatalog/784-tampa-north/39378-brighton-park/393780000-brighton-park/e313/0087-12196-glacier-peak-lane/alford_ele_b.jpg?iar=1&sc=1&thn=1&w=425&rev=952a1ae1cb684463b6f49dd462188747&hash=473BD5932EC2A84C0F2C62BFBCE75A51"
           ],
-          "incentive": 26990,
-          "incentiveLabel": "(26,990)"
+          "incentive": 5990,
+          "incentiveLabel": "(5,990)"
         },
         {
           "lot": "89",
@@ -1854,24 +1771,6 @@
           "photo": "https://www.drhorton.com/-/media/drhorton/productcatalog/784-tampa-north/39378-brighton-park/393780000-brighton-park/e311/0088-12188-glacier-peak-lane/greenbriar_ele_c.jpg?iar=1&sc=1&thn=1&w=425&rev=575ea18a59134d7198ad82b089a13e81&hash=3F05F592B226CE0F6F58064E10BEEFB4",
           "photos": [
             "https://www.drhorton.com/-/media/drhorton/productcatalog/784-tampa-north/39378-brighton-park/393780000-brighton-park/e311/0088-12188-glacier-peak-lane/greenbriar_ele_c.jpg?iar=1&sc=1&thn=1&w=425&rev=575ea18a59134d7198ad82b089a13e81&hash=3F05F592B226CE0F6F58064E10BEEFB4"
-          ]
-        },
-        {
-          "lot": "87",
-          "address": "12196 Glacier Peak Ln",
-          "plan": "",
-          "price": 300000,
-          "priceLabel": "$300,000",
-          "beds": 5,
-          "homeSlug": "12196-glacier-peak-lane",
-          "sourceUrl": "https://www.drhorton.com/florida/tampa/hudson/brighton-park/qmis/12196-glacier-peak-lane",
-          "baths": "2",
-          "sqft": "1,739",
-          "story": "1",
-          "garage": "1",
-          "photo": "https://www.drhorton.com/-/media/drhorton/productcatalog/784-tampa-north/39378-brighton-park/393780000-brighton-park/e313/0087-12196-glacier-peak-lane/alford_ele_b.jpg?iar=1&sc=1&thn=1&w=425&rev=952a1ae1cb684463b6f49dd462188747&hash=473BD5932EC2A84C0F2C62BFBCE75A51",
-          "photos": [
-            "https://www.drhorton.com/-/media/drhorton/productcatalog/784-tampa-north/39378-brighton-park/393780000-brighton-park/e313/0087-12196-glacier-peak-lane/alford_ele_b.jpg?iar=1&sc=1&thn=1&w=425&rev=952a1ae1cb684463b6f49dd462188747&hash=473BD5932EC2A84C0F2C62BFBCE75A51"
           ]
         }
       ],
@@ -1966,7 +1865,9 @@
           "photo": "https://www.drhorton.com/-/media/drhorton/productcatalog/390-tampa-south/39276-brookside/392760000-brookside/4ebb/0884-1218-alpine-ash-pl/fl_tampanorth_drhorton_calic_nocl.jpg?iar=1&sc=1&thn=1&w=425&rev=a39dcd7726084b7d909ee04bcdf2f217&hash=E6E8B8B8D2488FBB879EFD5F24AC85DE",
           "photos": [
             "https://www.drhorton.com/-/media/drhorton/productcatalog/390-tampa-south/39276-brookside/392760000-brookside/4ebb/0884-1218-alpine-ash-pl/fl_tampanorth_drhorton_calic_nocl.jpg?iar=1&sc=1&thn=1&w=425&rev=a39dcd7726084b7d909ee04bcdf2f217&hash=E6E8B8B8D2488FBB879EFD5F24AC85DE"
-          ]
+          ],
+          "incentive": 27990,
+          "incentiveLabel": "(27,990)"
         },
         {
           "lot": "6",
@@ -2186,14 +2087,34 @@
       "slug": "deerbrook",
       "name": "Deerbrook",
       "address": "7103 Beaverhead Lane, Land O Lakes, FL 34638",
-      "availableCount": 5,
+      "availableCount": 4,
       "lowestPrice": 335000,
-      "highestPrice": 420000,
+      "highestPrice": 400000,
       "beds": [
         3,
         4
       ],
       "lots": [
+        {
+          "lot": "38",
+          "address": "6948 Flint Creek Dr",
+          "plan": "",
+          "price": 340000,
+          "priceLabel": "$340,000",
+          "beds": 4,
+          "homeSlug": "6948-flint-creek-drive",
+          "sourceUrl": "https://www.drhorton.com/florida/tampa/land-o-lakes/deerbrook/qmis/6948-flint-creek-drive",
+          "baths": "2",
+          "sqft": "1,665",
+          "story": "1",
+          "garage": "2",
+          "photo": "https://www.drhorton.com/-/media/drhorton/productcatalog/784-tampa-north/39220-deerbrook/392200000-deerbrook-40s-exp/3emb/0125-6948-flint-creek-drive/haper_elv_g_angeline_garage_hardware1.jpg?iar=1&sc=1&thn=1&w=425&rev=98f663382d4a4bbd96560457a8ea6465&hash=35FAF2FD636DD73A7E43634BAE4720BA",
+          "photos": [
+            "https://www.drhorton.com/-/media/drhorton/productcatalog/784-tampa-north/39220-deerbrook/392200000-deerbrook-40s-exp/3emb/0125-6948-flint-creek-drive/haper_elv_g_angeline_garage_hardware1.jpg?iar=1&sc=1&thn=1&w=425&rev=98f663382d4a4bbd96560457a8ea6465&hash=35FAF2FD636DD73A7E43634BAE4720BA"
+          ],
+          "incentive": 16990,
+          "incentiveLabel": "(16,990)"
+        },
         {
           "lot": "36",
           "address": "6928 Flint Creek Dr",
@@ -2228,42 +2149,6 @@
           "photo": "https://www.drhorton.com/-/media/drhorton/productcatalog/784-tampa-north/39220-deerbrook/392200000-deerbrook-40s-exp/3emb/0122-6914-flint-creek-drive/haper_elv_c_angeline_garage_hardware2.jpg?iar=1&sc=1&thn=1&w=425&rev=a254a5148f3948fe8172770f6609b710&hash=DE79F2A3D35683183AF0CC539CF9C4AA",
           "photos": [
             "https://www.drhorton.com/-/media/drhorton/productcatalog/784-tampa-north/39220-deerbrook/392200000-deerbrook-40s-exp/3emb/0122-6914-flint-creek-drive/haper_elv_c_angeline_garage_hardware2.jpg?iar=1&sc=1&thn=1&w=425&rev=a254a5148f3948fe8172770f6609b710&hash=DE79F2A3D35683183AF0CC539CF9C4AA"
-          ]
-        },
-        {
-          "lot": "38",
-          "address": "6948 Flint Creek Dr",
-          "plan": "",
-          "price": 340000,
-          "priceLabel": "$340,000",
-          "beds": 4,
-          "homeSlug": "6948-flint-creek-drive",
-          "sourceUrl": "https://www.drhorton.com/florida/tampa/land-o-lakes/deerbrook/qmis/6948-flint-creek-drive",
-          "baths": "2",
-          "sqft": "1,665",
-          "story": "1",
-          "garage": "2",
-          "photo": "https://www.drhorton.com/-/media/drhorton/productcatalog/784-tampa-north/39220-deerbrook/392200000-deerbrook-40s-exp/3emb/0125-6948-flint-creek-drive/haper_elv_g_angeline_garage_hardware1.jpg?iar=1&sc=1&thn=1&w=425&rev=98f663382d4a4bbd96560457a8ea6465&hash=35FAF2FD636DD73A7E43634BAE4720BA",
-          "photos": [
-            "https://www.drhorton.com/-/media/drhorton/productcatalog/784-tampa-north/39220-deerbrook/392200000-deerbrook-40s-exp/3emb/0125-6948-flint-creek-drive/haper_elv_g_angeline_garage_hardware1.jpg?iar=1&sc=1&thn=1&w=425&rev=98f663382d4a4bbd96560457a8ea6465&hash=35FAF2FD636DD73A7E43634BAE4720BA"
-          ]
-        },
-        {
-          "lot": "8",
-          "address": "7596 Broad River Ave",
-          "plan": "",
-          "price": 420000,
-          "priceLabel": "$420,000",
-          "beds": 4,
-          "homeSlug": "7596-broad-river-avenue",
-          "sourceUrl": "https://www.drhorton.com/florida/tampa/land-o-lakes/deerbrook/qmis/7596-broad-river-avenue",
-          "baths": "2.5",
-          "sqft": "2,045",
-          "story": "1",
-          "garage": "2",
-          "photo": "https://www.drhorton.com/-/media/drhorton/productcatalog/784-tampa-north/39220-deerbrook/393990000-deerbrook-50s-drh/2045/0003-7596-broad-river-avenue/lantana_d_angeline_garage_hw_stone.jpg?iar=1&sc=1&thn=1&w=425&rev=ee279fb1d1b64c7281185789deebeb82&hash=CB8116D4D8BF5D8A6D01D2E03DA3A64D",
-          "photos": [
-            "https://www.drhorton.com/-/media/drhorton/productcatalog/784-tampa-north/39220-deerbrook/393990000-deerbrook-50s-drh/2045/0003-7596-broad-river-avenue/lantana_d_angeline_garage_hw_stone.jpg?iar=1&sc=1&thn=1&w=425&rev=ee279fb1d1b64c7281185789deebeb82&hash=CB8116D4D8BF5D8A6D01D2E03DA3A64D"
           ]
         },
         {
@@ -2482,21 +2367,6 @@
           ]
         },
         {
-          "slug": "3327",
-          "name": "Sea Cliff",
-          "startingLabel": "Starting in the $515s",
-          "sourceUrl": "https://www.drhorton.com/florida/tampa/land-o-lakes/deerbrook/floor-plans/3327",
-          "beds": 4,
-          "baths": "3.5",
-          "sqft": "3,334",
-          "story": "2",
-          "garage": "2",
-          "photo": "https://www.drhorton.com/-/media/drhorton/productcatalog/784-tampa-north/39220-deerbrook/393990000-deerbrook-50s-drh/3327/cliff_elv_l_-_hw.jpg?as=1&w=425&rev=97608aa0dbfe4a77a8b309baee0fe59f&hash=BF660782BBAB82BB7BD0B4F3B29CFE7A",
-          "photos": [
-            "https://www.drhorton.com/-/media/drhorton/productcatalog/784-tampa-north/39220-deerbrook/393990000-deerbrook-50s-drh/3327/cliff_elv_l_-_hw.jpg?as=1&w=425&rev=97608aa0dbfe4a77a8b309baee0fe59f&hash=BF660782BBAB82BB7BD0B4F3B29CFE7A"
-          ]
-        },
-        {
           "slug": "3975",
           "name": "Torino",
           "startingLabel": "Starting in the $590s",
@@ -2542,7 +2412,29 @@
           "photo": "https://www.drhorton.com/-/media/drhorton/productcatalog/390-tampa-south/39350-farm-at-varrea/393500000-farm-at-varrea-40s-exp/e302/1521-4611-hidden-farm-drive/fl_drhorton_tampanorth_allexii_cwithstone.jpg?iar=1&sc=1&thn=1&w=425&rev=8ef2180a66f042ff9332333320269a25&hash=07D6BC69DF9023C7C8568BA48DBD2E7E",
           "photos": [
             "https://www.drhorton.com/-/media/drhorton/productcatalog/390-tampa-south/39350-farm-at-varrea/393500000-farm-at-varrea-40s-exp/e302/1521-4611-hidden-farm-drive/fl_drhorton_tampanorth_allexii_cwithstone.jpg?iar=1&sc=1&thn=1&w=425&rev=8ef2180a66f042ff9332333320269a25&hash=07D6BC69DF9023C7C8568BA48DBD2E7E"
-          ]
+          ],
+          "incentive": 29215,
+          "incentiveLabel": "(29,215)"
+        },
+        {
+          "lot": "155",
+          "address": "4409 Hidden Farm Drive",
+          "plan": "",
+          "price": 350000,
+          "priceLabel": "$350,000",
+          "beds": 4,
+          "homeSlug": "4409-hidden-farm-drive",
+          "sourceUrl": "https://www.drhorton.com/florida/tampa/plant-city/farm-at-varrea/qmis/4409-hidden-farm-drive",
+          "baths": "2.5",
+          "sqft": "2,045",
+          "story": "1",
+          "garage": "2",
+          "photo": "https://www.drhorton.com/-/media/drhorton/productcatalog/390-tampa-south/39350-farm-at-varrea/393520000-farm-at-varrea-50s-trdtn/2045/0215-4409-hidden-farm-drive/fl_tampanorth_drhorton_lantana_d.jpg?iar=1&sc=1&thn=1&w=425&rev=2e4eaf62f1a34744b8bf631b770cb793&hash=B26A0ECB2B9CD6026CA3CC975042F596",
+          "photos": [
+            "https://www.drhorton.com/-/media/drhorton/productcatalog/390-tampa-south/39350-farm-at-varrea/393520000-farm-at-varrea-50s-trdtn/2045/0215-4409-hidden-farm-drive/fl_tampanorth_drhorton_lantana_d.jpg?iar=1&sc=1&thn=1&w=425&rev=2e4eaf62f1a34744b8bf631b770cb793&hash=B26A0ECB2B9CD6026CA3CC975042F596"
+          ],
+          "incentive": 38990,
+          "incentiveLabel": "(38,990)"
         },
         {
           "lot": "207",
@@ -2650,24 +2542,6 @@
           "photo": "https://www.drhorton.com/-/media/drhorton/productcatalog/390-tampa/39350-farm-at-varrea/393520000-farm-at-varrea-50s-trdtn/2045/0120-3525-harvest-gardens-loop/fl_tampanorth_drhorton_lantana_f.jpg?iar=1&sc=1&thn=1&w=425&rev=9d6423de39a044a8891d531ee2459417&hash=F5FD0250B9E7457C0F86688BC1B705D8",
           "photos": [
             "https://www.drhorton.com/-/media/drhorton/productcatalog/390-tampa/39350-farm-at-varrea/393520000-farm-at-varrea-50s-trdtn/2045/0120-3525-harvest-gardens-loop/fl_tampanorth_drhorton_lantana_f.jpg?iar=1&sc=1&thn=1&w=425&rev=9d6423de39a044a8891d531ee2459417&hash=F5FD0250B9E7457C0F86688BC1B705D8"
-          ]
-        },
-        {
-          "lot": "155",
-          "address": "4409 Hidden Farm Drive",
-          "plan": "",
-          "price": 350000,
-          "priceLabel": "$350,000",
-          "beds": 4,
-          "homeSlug": "4409-hidden-farm-drive",
-          "sourceUrl": "https://www.drhorton.com/florida/tampa/plant-city/farm-at-varrea/qmis/4409-hidden-farm-drive",
-          "baths": "2.5",
-          "sqft": "2,045",
-          "story": "1",
-          "garage": "2",
-          "photo": "https://www.drhorton.com/-/media/drhorton/productcatalog/390-tampa-south/39350-farm-at-varrea/393520000-farm-at-varrea-50s-trdtn/2045/0215-4409-hidden-farm-drive/fl_tampanorth_drhorton_lantana_d.jpg?iar=1&sc=1&thn=1&w=425&rev=2e4eaf62f1a34744b8bf631b770cb793&hash=B26A0ECB2B9CD6026CA3CC975042F596",
-          "photos": [
-            "https://www.drhorton.com/-/media/drhorton/productcatalog/390-tampa-south/39350-farm-at-varrea/393520000-farm-at-varrea-50s-trdtn/2045/0215-4409-hidden-farm-drive/fl_tampanorth_drhorton_lantana_d.jpg?iar=1&sc=1&thn=1&w=425&rev=2e4eaf62f1a34744b8bf631b770cb793&hash=B26A0ECB2B9CD6026CA3CC975042F596"
           ]
         },
         {
@@ -3458,33 +3332,13 @@
       "slug": "hernando-spot-lots",
       "name": "Hernando County Spot Lots",
       "address": "11448 Spring Hill Drive, Spring Hill, FL 34609",
-      "availableCount": 4,
-      "lowestPrice": 300000,
+      "availableCount": 3,
+      "lowestPrice": 320000,
       "highestPrice": 345000,
       "beds": [
         4
       ],
       "lots": [
-        {
-          "lot": "7",
-          "address": "12646 Linden Dr",
-          "plan": "",
-          "price": 300000,
-          "priceLabel": "$300,000",
-          "beds": 4,
-          "homeSlug": "12646-linden-dr",
-          "sourceUrl": "https://www.drhorton.com/florida/tampa/spring-hill/hernando-spot-lots/qmis/12646-linden-dr",
-          "baths": "2",
-          "sqft": "1,828",
-          "story": "1",
-          "garage": "2",
-          "photo": "https://www.drhorton.com/-/media/drhorton/productcatalog/347-ocala/34773-hernando-spot-lots/347730000-hernando-spot-lots/4ebb/0393-12646-linden-dr/cali-c-gen3-elev_ind.jpg?iar=1&sc=1&thn=1&w=425&rev=f815dbdbe3c44db8960b51371c8bf441&hash=B26AD99B2F10C228470A18FA70DB9204",
-          "photos": [
-            "https://www.drhorton.com/-/media/drhorton/productcatalog/347-ocala/34773-hernando-spot-lots/347730000-hernando-spot-lots/4ebb/0393-12646-linden-dr/cali-c-gen3-elev_ind.jpg?iar=1&sc=1&thn=1&w=425&rev=f815dbdbe3c44db8960b51371c8bf441&hash=B26AD99B2F10C228470A18FA70DB9204"
-          ],
-          "incentive": 49070,
-          "incentiveLabel": "(49,070)"
-        },
         {
           "lot": "15",
           "address": "12637 Linden Dr",
@@ -3501,7 +3355,9 @@
           "photo": "https://www.drhorton.com/-/media/drhorton/productcatalog/347-ocala/34773-hernando-spot-lots/347730000-hernando-spot-lots/4ebb/0391-12637-linden-dr/cali-d-gen3-elev_ind.jpg?iar=1&sc=1&thn=1&w=425&rev=d47e1b35d7ed42c0a2a7ab363b3010f7&hash=7AEAD61D9392A90C55F46ECE1FCF2956",
           "photos": [
             "https://www.drhorton.com/-/media/drhorton/productcatalog/347-ocala/34773-hernando-spot-lots/347730000-hernando-spot-lots/4ebb/0391-12637-linden-dr/cali-d-gen3-elev_ind.jpg?iar=1&sc=1&thn=1&w=425&rev=d47e1b35d7ed42c0a2a7ab363b3010f7&hash=7AEAD61D9392A90C55F46ECE1FCF2956"
-          ]
+          ],
+          "incentive": 30070,
+          "incentiveLabel": "(30,070)"
         },
         {
           "lot": "2",
@@ -3571,6 +3427,26 @@
       ],
       "lots": [
         {
+          "lot": "38",
+          "address": "1121 Arrowhead Vine Ct",
+          "plan": "",
+          "price": 330000,
+          "priceLabel": "$330,000",
+          "beds": 4,
+          "homeSlug": "1121-arrowhead-vine-ct",
+          "sourceUrl": "https://www.drhorton.com/florida/tampa/plant-city/holloway-landing/qmis/1121-arrowhead-vine-ct",
+          "baths": "2",
+          "sqft": "1,665",
+          "story": "1",
+          "garage": "2",
+          "photo": "https://www.drhorton.com/-/media/drhorton/productcatalog/390-tampa-south/39388-holloway-landing/393880000-holloway-landing-60s-exp/3emb/0038-1121-arrowhead-vine-ct/north-harper-g-stucco-gen3-elev_ind.jpg?iar=1&sc=1&thn=1&w=425&rev=7d29ca9a13f84e5c8592037a0e6dd6f3&hash=6DD68746CC2FC78AC0F7A249EB2C3BA2",
+          "photos": [
+            "https://www.drhorton.com/-/media/drhorton/productcatalog/390-tampa-south/39388-holloway-landing/393880000-holloway-landing-60s-exp/3emb/0038-1121-arrowhead-vine-ct/north-harper-g-stucco-gen3-elev_ind.jpg?iar=1&sc=1&thn=1&w=425&rev=7d29ca9a13f84e5c8592037a0e6dd6f3&hash=6DD68746CC2FC78AC0F7A249EB2C3BA2"
+          ],
+          "incentive": 27990,
+          "incentiveLabel": "(27,990)"
+        },
+        {
           "lot": "36",
           "address": "1117 Arrowhead Vine Ct",
           "plan": "",
@@ -3586,9 +3462,7 @@
           "photo": "https://www.drhorton.com/-/media/drhorton/productcatalog/390-tampa-south/39388-holloway-landing/393880000-holloway-landing-60s-exp/e407/0036-1117-arrowhead-vine-ct/freepoart_b_no_stone_8_0_no_cl.jpg?iar=1&sc=1&thn=1&w=425&rev=17daf55d5f5d4c48b3b0606bed71def2&hash=2A39790155C02E2F538683621ED44514",
           "photos": [
             "https://www.drhorton.com/-/media/drhorton/productcatalog/390-tampa-south/39388-holloway-landing/393880000-holloway-landing-60s-exp/e407/0036-1117-arrowhead-vine-ct/freepoart_b_no_stone_8_0_no_cl.jpg?iar=1&sc=1&thn=1&w=425&rev=17daf55d5f5d4c48b3b0606bed71def2&hash=2A39790155C02E2F538683621ED44514"
-          ],
-          "incentive": 21990,
-          "incentiveLabel": "(21,990)"
+          ]
         },
         {
           "lot": "37",
@@ -3606,24 +3480,6 @@
           "photo": "https://www.drhorton.com/-/media/drhorton/productcatalog/390-tampa-south/39388-holloway-landing/393880000-holloway-landing-60s-exp/e406/0037-1119-arrowhead-vine-ct/archer_ele_a_c8_without_stone_8-0.jpg?iar=1&sc=1&thn=1&w=425&rev=7dcefb0134ed4928856566ed24d419f6&hash=93CF1FFC6021515E23A16EA5426FF444",
           "photos": [
             "https://www.drhorton.com/-/media/drhorton/productcatalog/390-tampa-south/39388-holloway-landing/393880000-holloway-landing-60s-exp/e406/0037-1119-arrowhead-vine-ct/archer_ele_a_c8_without_stone_8-0.jpg?iar=1&sc=1&thn=1&w=425&rev=7dcefb0134ed4928856566ed24d419f6&hash=93CF1FFC6021515E23A16EA5426FF444"
-          ]
-        },
-        {
-          "lot": "38",
-          "address": "1121 Arrowhead Vine Ct",
-          "plan": "",
-          "price": 330000,
-          "priceLabel": "$330,000",
-          "beds": 4,
-          "homeSlug": "1121-arrowhead-vine-ct",
-          "sourceUrl": "https://www.drhorton.com/florida/tampa/plant-city/holloway-landing/qmis/1121-arrowhead-vine-ct",
-          "baths": "2",
-          "sqft": "1,665",
-          "story": "1",
-          "garage": "2",
-          "photo": "https://www.drhorton.com/-/media/drhorton/productcatalog/390-tampa-south/39388-holloway-landing/393880000-holloway-landing-60s-exp/3emb/0038-1121-arrowhead-vine-ct/north-harper-g-stucco-gen3-elev_ind.jpg?iar=1&sc=1&thn=1&w=425&rev=7d29ca9a13f84e5c8592037a0e6dd6f3&hash=6DD68746CC2FC78AC0F7A249EB2C3BA2",
-          "photos": [
-            "https://www.drhorton.com/-/media/drhorton/productcatalog/390-tampa-south/39388-holloway-landing/393880000-holloway-landing-60s-exp/3emb/0038-1121-arrowhead-vine-ct/north-harper-g-stucco-gen3-elev_ind.jpg?iar=1&sc=1&thn=1&w=425&rev=7d29ca9a13f84e5c8592037a0e6dd6f3&hash=6DD68746CC2FC78AC0F7A249EB2C3BA2"
           ]
         },
         {
@@ -4707,24 +4563,24 @@
       ],
       "lots": [
         {
-          "lot": "134",
-          "address": "1047 Spotted Egret Loop",
+          "lot": "131",
+          "address": "1041 Spotted Egret Loop",
           "plan": "",
-          "price": 275000,
-          "priceLabel": "$275,000",
+          "price": 250000,
+          "priceLabel": "$250,000",
           "beds": 3,
-          "homeSlug": "1047-spotted-egret-loop",
-          "sourceUrl": "https://www.drhorton.com/florida/tampa/ruskin/ruskin-preserve-townhomes/qmis/1047-spotted-egret-loop",
+          "homeSlug": "1041-spotted-egret-loop",
+          "sourceUrl": "https://www.drhorton.com/florida/tampa/ruskin/ruskin-preserve-townhomes/qmis/1041-spotted-egret-loop",
           "baths": "2.5",
-          "sqft": "1,463",
+          "sqft": "1,464",
           "story": "2",
           "garage": "1",
-          "photo": "https://www.drhorton.com/-/media/drhorton/productcatalog/390-tampa-south/39459-ruskin-preserve/394590000-ruskin-preserve-south-th/t20a/0090-1047-spotted-egret-loop/pearson_ele_d_all_2_car_wide_driveway_cs_green_e1.jpg?iar=1&sc=1&thn=1&w=425&rev=a42a313867354c8daec1f609b0d367f5&hash=04A486ED952280B2C74329327F77BB2C",
+          "photo": "https://www.drhorton.com/-/media/drhorton/productcatalog/390-tampa-south/39459-ruskin-preserve/394590000-ruskin-preserve-south-th/t20b/0087-1041-spotted-egret-loop/pearson_ele_d_all_2_car_wide_driveway_cs_green_e1.jpg?iar=1&sc=1&thn=1&w=425&rev=1bb7f62daf5c49a9a99c37e1cdfc1eeb&hash=AB8886D0753A4FCF674B2AFD5E057667",
           "photos": [
-            "https://www.drhorton.com/-/media/drhorton/productcatalog/390-tampa-south/39459-ruskin-preserve/394590000-ruskin-preserve-south-th/t20a/0090-1047-spotted-egret-loop/pearson_ele_d_all_2_car_wide_driveway_cs_green_e1.jpg?iar=1&sc=1&thn=1&w=425&rev=a42a313867354c8daec1f609b0d367f5&hash=04A486ED952280B2C74329327F77BB2C"
+            "https://www.drhorton.com/-/media/drhorton/productcatalog/390-tampa-south/39459-ruskin-preserve/394590000-ruskin-preserve-south-th/t20b/0087-1041-spotted-egret-loop/pearson_ele_d_all_2_car_wide_driveway_cs_green_e1.jpg?iar=1&sc=1&thn=1&w=425&rev=1bb7f62daf5c49a9a99c37e1cdfc1eeb&hash=AB8886D0753A4FCF674B2AFD5E057667"
           ],
-          "incentive": 6990,
-          "incentiveLabel": "(6,990)"
+          "incentive": 18990,
+          "incentiveLabel": "(18,990)"
         },
         {
           "lot": "129",
@@ -4763,21 +4619,21 @@
           ]
         },
         {
-          "lot": "131",
-          "address": "1041 Spotted Egret Loop",
+          "lot": "134",
+          "address": "1047 Spotted Egret Loop",
           "plan": "",
-          "price": 250000,
-          "priceLabel": "$250,000",
+          "price": 275000,
+          "priceLabel": "$275,000",
           "beds": 3,
-          "homeSlug": "1041-spotted-egret-loop",
-          "sourceUrl": "https://www.drhorton.com/florida/tampa/ruskin/ruskin-preserve-townhomes/qmis/1041-spotted-egret-loop",
+          "homeSlug": "1047-spotted-egret-loop",
+          "sourceUrl": "https://www.drhorton.com/florida/tampa/ruskin/ruskin-preserve-townhomes/qmis/1047-spotted-egret-loop",
           "baths": "2.5",
-          "sqft": "1,464",
+          "sqft": "1,463",
           "story": "2",
           "garage": "1",
-          "photo": "https://www.drhorton.com/-/media/drhorton/productcatalog/390-tampa-south/39459-ruskin-preserve/394590000-ruskin-preserve-south-th/t20b/0087-1041-spotted-egret-loop/pearson_ele_d_all_2_car_wide_driveway_cs_green_e1.jpg?iar=1&sc=1&thn=1&w=425&rev=1bb7f62daf5c49a9a99c37e1cdfc1eeb&hash=AB8886D0753A4FCF674B2AFD5E057667",
+          "photo": "https://www.drhorton.com/-/media/drhorton/productcatalog/390-tampa-south/39459-ruskin-preserve/394590000-ruskin-preserve-south-th/t20a/0090-1047-spotted-egret-loop/pearson_ele_d_all_2_car_wide_driveway_cs_green_e1.jpg?iar=1&sc=1&thn=1&w=425&rev=a42a313867354c8daec1f609b0d367f5&hash=04A486ED952280B2C74329327F77BB2C",
           "photos": [
-            "https://www.drhorton.com/-/media/drhorton/productcatalog/390-tampa-south/39459-ruskin-preserve/394590000-ruskin-preserve-south-th/t20b/0087-1041-spotted-egret-loop/pearson_ele_d_all_2_car_wide_driveway_cs_green_e1.jpg?iar=1&sc=1&thn=1&w=425&rev=1bb7f62daf5c49a9a99c37e1cdfc1eeb&hash=AB8886D0753A4FCF674B2AFD5E057667"
+            "https://www.drhorton.com/-/media/drhorton/productcatalog/390-tampa-south/39459-ruskin-preserve/394590000-ruskin-preserve-south-th/t20a/0090-1047-spotted-egret-loop/pearson_ele_d_all_2_car_wide_driveway_cs_green_e1.jpg?iar=1&sc=1&thn=1&w=425&rev=a42a313867354c8daec1f609b0d367f5&hash=04A486ED952280B2C74329327F77BB2C"
           ]
         }
       ],
@@ -5021,24 +4877,6 @@
       ],
       "lots": [
         {
-          "lot": "80",
-          "address": "10563 Tucker Rd",
-          "plan": "",
-          "price": 260000,
-          "priceLabel": "$260,000",
-          "beds": 3,
-          "homeSlug": "10563-tucker-rd",
-          "sourceUrl": "https://www.drhorton.com/florida/tampa/weeki-wachee/sandal-key/qmis/10563-tucker-rd",
-          "baths": "2",
-          "sqft": "1,504",
-          "story": "1",
-          "garage": "2",
-          "photo": "https://www.drhorton.com/-/media/drhorton/productcatalog/347-ocala/97453-sandal-key/974530000-sandal-key-40s-exp/3eab/0043-10563-tucker-rd/allex-c-8ft-gen3-elev_ind.jpg?iar=1&sc=1&thn=1&w=425&rev=79ba5c024c1b428c8c40f515e92554c4&hash=DCB315C4931EBB592B3F33C66152FF1F",
-          "photos": [
-            "https://www.drhorton.com/-/media/drhorton/productcatalog/347-ocala/97453-sandal-key/974530000-sandal-key-40s-exp/3eab/0043-10563-tucker-rd/allex-c-8ft-gen3-elev_ind.jpg?iar=1&sc=1&thn=1&w=425&rev=79ba5c024c1b428c8c40f515e92554c4&hash=DCB315C4931EBB592B3F33C66152FF1F"
-          ]
-        },
-        {
           "lot": "81",
           "address": "10569 Tucker Rd",
           "plan": "",
@@ -5054,6 +4892,26 @@
           "photo": "https://www.drhorton.com/-/media/drhorton/productcatalog/347-ocala/97453-sandal-key/974530000-sandal-key-40s-exp/3eeb/0044-10569-tucker-rd/elston_ii-g-8ft-gen3-elev_ind__.jpg?iar=1&sc=1&thn=1&w=425&rev=92176d2436264b439131a873c5a5fc33&hash=B01D540D4CA96DE829742FE37D16CF08",
           "photos": [
             "https://www.drhorton.com/-/media/drhorton/productcatalog/347-ocala/97453-sandal-key/974530000-sandal-key-40s-exp/3eeb/0044-10569-tucker-rd/elston_ii-g-8ft-gen3-elev_ind__.jpg?iar=1&sc=1&thn=1&w=425&rev=92176d2436264b439131a873c5a5fc33&hash=B01D540D4CA96DE829742FE37D16CF08"
+          ],
+          "incentive": 23070,
+          "incentiveLabel": "(23,070)"
+        },
+        {
+          "lot": "80",
+          "address": "10563 Tucker Rd",
+          "plan": "",
+          "price": 260000,
+          "priceLabel": "$260,000",
+          "beds": 3,
+          "homeSlug": "10563-tucker-rd",
+          "sourceUrl": "https://www.drhorton.com/florida/tampa/weeki-wachee/sandal-key/qmis/10563-tucker-rd",
+          "baths": "2",
+          "sqft": "1,504",
+          "story": "1",
+          "garage": "2",
+          "photo": "https://www.drhorton.com/-/media/drhorton/productcatalog/347-ocala/97453-sandal-key/974530000-sandal-key-40s-exp/3eab/0043-10563-tucker-rd/allex-c-8ft-gen3-elev_ind.jpg?iar=1&sc=1&thn=1&w=425&rev=79ba5c024c1b428c8c40f515e92554c4&hash=DCB315C4931EBB592B3F33C66152FF1F",
+          "photos": [
+            "https://www.drhorton.com/-/media/drhorton/productcatalog/347-ocala/97453-sandal-key/974530000-sandal-key-40s-exp/3eab/0043-10563-tucker-rd/allex-c-8ft-gen3-elev_ind.jpg?iar=1&sc=1&thn=1&w=425&rev=79ba5c024c1b428c8c40f515e92554c4&hash=DCB315C4931EBB592B3F33C66152FF1F"
           ]
         },
         {
@@ -5491,6 +5349,26 @@
       ],
       "lots": [
         {
+          "lot": "15",
+          "address": "11920 Noble Chase Path",
+          "plan": "",
+          "price": 260000,
+          "priceLabel": "$260,000",
+          "beds": 3,
+          "homeSlug": "11920-noble-chase-path",
+          "sourceUrl": "https://www.drhorton.com/florida/tampa/dade-city/sandhill/qmis/11920-noble-chase-path",
+          "baths": "2",
+          "sqft": "1,560",
+          "story": "1",
+          "garage": "2",
+          "photo": "https://www.drhorton.com/-/media/drhorton/productcatalog/784-tampa-north/39403-sandhill/394030000-sandhill-40s-exp/e302/0015-11920-noble-chase-path/fl_tampanorth_drhorton_allexii_c_nocl.jpg?iar=1&sc=1&thn=1&w=425&rev=cdb859d77c8e464dafdd3b683f897f40&hash=C37B65A9403D9A439286767A27D06330",
+          "photos": [
+            "https://www.drhorton.com/-/media/drhorton/productcatalog/784-tampa-north/39403-sandhill/394030000-sandhill-40s-exp/e302/0015-11920-noble-chase-path/fl_tampanorth_drhorton_allexii_c_nocl.jpg?iar=1&sc=1&thn=1&w=425&rev=cdb859d77c8e464dafdd3b683f897f40&hash=C37B65A9403D9A439286767A27D06330"
+          ],
+          "incentive": 26340,
+          "incentiveLabel": "(26,340)"
+        },
+        {
           "lot": "24",
           "address": "11955 Fallow Down Dr",
           "plan": "",
@@ -5562,24 +5440,6 @@
           "photo": "https://www.drhorton.com/-/media/drhorton/productcatalog/784-tampa-north/39403-sandhill/394030000-sandhill-40s-exp/e303/0014-11912-noble-chase-path/fl_tampanorth_drhorton_elstonii_h_nocl.jpg?iar=1&sc=1&thn=1&w=425&rev=781adf46eaf14001a291926b48a72102&hash=C6B9DE0014A94B3E85409B54561BA53E",
           "photos": [
             "https://www.drhorton.com/-/media/drhorton/productcatalog/784-tampa-north/39403-sandhill/394030000-sandhill-40s-exp/e303/0014-11912-noble-chase-path/fl_tampanorth_drhorton_elstonii_h_nocl.jpg?iar=1&sc=1&thn=1&w=425&rev=781adf46eaf14001a291926b48a72102&hash=C6B9DE0014A94B3E85409B54561BA53E"
-          ]
-        },
-        {
-          "lot": "15",
-          "address": "11920 Noble Chase Path",
-          "plan": "",
-          "price": 260000,
-          "priceLabel": "$260,000",
-          "beds": 3,
-          "homeSlug": "11920-noble-chase-path",
-          "sourceUrl": "https://www.drhorton.com/florida/tampa/dade-city/sandhill/qmis/11920-noble-chase-path",
-          "baths": "2",
-          "sqft": "1,560",
-          "story": "1",
-          "garage": "2",
-          "photo": "https://www.drhorton.com/-/media/drhorton/productcatalog/784-tampa-north/39403-sandhill/394030000-sandhill-40s-exp/e302/0015-11920-noble-chase-path/fl_tampanorth_drhorton_allexii_c_nocl.jpg?iar=1&sc=1&thn=1&w=425&rev=cdb859d77c8e464dafdd3b683f897f40&hash=C37B65A9403D9A439286767A27D06330",
-          "photos": [
-            "https://www.drhorton.com/-/media/drhorton/productcatalog/784-tampa-north/39403-sandhill/394030000-sandhill-40s-exp/e302/0015-11920-noble-chase-path/fl_tampanorth_drhorton_allexii_c_nocl.jpg?iar=1&sc=1&thn=1&w=425&rev=cdb859d77c8e464dafdd3b683f897f40&hash=C37B65A9403D9A439286767A27D06330"
           ]
         },
         {
@@ -5924,6 +5784,26 @@
       ],
       "lots": [
         {
+          "lot": "161",
+          "address": "4153 Kona Cir",
+          "plan": "",
+          "price": 240000,
+          "priceLabel": "$240,000",
+          "beds": 3,
+          "homeSlug": "4153-kona-cir",
+          "sourceUrl": "https://www.drhorton.com/florida/tampa/spring-hill/somerset-bay/qmis/4153-kona-cir",
+          "baths": "2",
+          "sqft": "1,223",
+          "story": "1",
+          "garage": "1",
+          "photo": "https://www.drhorton.com/-/media/drhorton/productcatalog/347-ocala/34777-somerset-bay/347770000-somerset-bay-exp-40s-bfs/e311/0161-4153-kona-cir/1223_e311_greenbriar_ele_c_cs7.jpg?iar=1&sc=1&thn=1&w=425&rev=1cbafc1c26eb48b1bdb94b5c6b3b8597&hash=27717D9D1C12C4E3DAD78B161ABD7402",
+          "photos": [
+            "https://www.drhorton.com/-/media/drhorton/productcatalog/347-ocala/34777-somerset-bay/347770000-somerset-bay-exp-40s-bfs/e311/0161-4153-kona-cir/1223_e311_greenbriar_ele_c_cs7.jpg?iar=1&sc=1&thn=1&w=425&rev=1cbafc1c26eb48b1bdb94b5c6b3b8597&hash=27717D9D1C12C4E3DAD78B161ABD7402"
+          ],
+          "incentive": 18070,
+          "incentiveLabel": "(18,070)"
+        },
+        {
           "lot": "390",
           "address": "4100 Kona Cir",
           "plan": "",
@@ -5975,24 +5855,6 @@
           "photo": "https://www.drhorton.com/-/media/drhorton/productcatalog/347-ocala/34777-somerset-bay/347770000-somerset-bay-exp-40s-bfs/e312/0209-4148-kona-cir/cameron_ele_c.jpg?iar=1&sc=1&thn=1&w=425&rev=6b87ba3d8cc84be6884ead9401fe03ef&hash=E9D77DDE58EF7CCF05C407454653B94F",
           "photos": [
             "https://www.drhorton.com/-/media/drhorton/productcatalog/347-ocala/34777-somerset-bay/347770000-somerset-bay-exp-40s-bfs/e312/0209-4148-kona-cir/cameron_ele_c.jpg?iar=1&sc=1&thn=1&w=425&rev=6b87ba3d8cc84be6884ead9401fe03ef&hash=E9D77DDE58EF7CCF05C407454653B94F"
-          ]
-        },
-        {
-          "lot": "161",
-          "address": "4153 Kona Cir",
-          "plan": "",
-          "price": 240000,
-          "priceLabel": "$240,000",
-          "beds": 3,
-          "homeSlug": "4153-kona-cir",
-          "sourceUrl": "https://www.drhorton.com/florida/tampa/spring-hill/somerset-bay/qmis/4153-kona-cir",
-          "baths": "2",
-          "sqft": "1,223",
-          "story": "1",
-          "garage": "1",
-          "photo": "https://www.drhorton.com/-/media/drhorton/productcatalog/347-ocala/34777-somerset-bay/347770000-somerset-bay-exp-40s-bfs/e311/0161-4153-kona-cir/1223_e311_greenbriar_ele_c_cs7.jpg?iar=1&sc=1&thn=1&w=425&rev=1cbafc1c26eb48b1bdb94b5c6b3b8597&hash=27717D9D1C12C4E3DAD78B161ABD7402",
-          "photos": [
-            "https://www.drhorton.com/-/media/drhorton/productcatalog/347-ocala/34777-somerset-bay/347770000-somerset-bay-exp-40s-bfs/e311/0161-4153-kona-cir/1223_e311_greenbriar_ele_c_cs7.jpg?iar=1&sc=1&thn=1&w=425&rev=1cbafc1c26eb48b1bdb94b5c6b3b8597&hash=27717D9D1C12C4E3DAD78B161ABD7402"
           ]
         },
         {
@@ -6339,26 +6201,6 @@
       ],
       "lots": [
         {
-          "lot": "57",
-          "address": "6918 Bayside Breeze Pl",
-          "plan": "",
-          "price": 350000,
-          "priceLabel": "$350,000",
-          "beds": 3,
-          "homeSlug": "6918-bayside-breeze-pl",
-          "sourceUrl": "https://www.drhorton.com/florida/tampa/gibsonton/towns-at-waterside/qmis/6918-bayside-breeze-pl",
-          "baths": "2.5",
-          "sqft": "1,758",
-          "story": "2",
-          "garage": "1",
-          "photo": "https://www.drhorton.com/-/media/drhorton/productcatalog/390-tampa/39237-towns-at-waterside/392370000-towns-at-waterside/1759/0057-6918-bayside-breeze-pl/001fl_tampanorth_drhorton_6unitth_scheme3.jpg?iar=1&sc=1&thn=1&w=425&rev=26fe28356d0a4d2aa60520d970a096d5&hash=807F265DC1DCEF9BAE70ABCD7B3B41D2",
-          "photos": [
-            "https://www.drhorton.com/-/media/drhorton/productcatalog/390-tampa/39237-towns-at-waterside/392370000-towns-at-waterside/1759/0057-6918-bayside-breeze-pl/001fl_tampanorth_drhorton_6unitth_scheme3.jpg?iar=1&sc=1&thn=1&w=425&rev=26fe28356d0a4d2aa60520d970a096d5&hash=807F265DC1DCEF9BAE70ABCD7B3B41D2"
-          ],
-          "incentive": 13990,
-          "incentiveLabel": "(13,990)"
-        },
-        {
           "lot": "58",
           "address": "6920 Bayside Breeze Pl",
           "plan": "",
@@ -6374,6 +6216,26 @@
           "photo": "https://www.drhorton.com/-/media/drhorton/productcatalog/390-tampa/39237-towns-at-waterside/392370000-towns-at-waterside/1674/0058-6920-bayside-breeze-pl/001fl_tampanorth_drhorton_6unitth_scheme3.jpg?iar=1&sc=1&thn=1&w=425&rev=696452c0e5874c67b10cbd56617d2038&hash=96C0958FD2FB21C786739422DE77565F",
           "photos": [
             "https://www.drhorton.com/-/media/drhorton/productcatalog/390-tampa/39237-towns-at-waterside/392370000-towns-at-waterside/1674/0058-6920-bayside-breeze-pl/001fl_tampanorth_drhorton_6unitth_scheme3.jpg?iar=1&sc=1&thn=1&w=425&rev=696452c0e5874c67b10cbd56617d2038&hash=96C0958FD2FB21C786739422DE77565F"
+          ],
+          "incentive": 29990,
+          "incentiveLabel": "(29,990)"
+        },
+        {
+          "lot": "57",
+          "address": "6918 Bayside Breeze Pl",
+          "plan": "",
+          "price": 350000,
+          "priceLabel": "$350,000",
+          "beds": 3,
+          "homeSlug": "6918-bayside-breeze-pl",
+          "sourceUrl": "https://www.drhorton.com/florida/tampa/gibsonton/towns-at-waterside/qmis/6918-bayside-breeze-pl",
+          "baths": "2.5",
+          "sqft": "1,758",
+          "story": "2",
+          "garage": "1",
+          "photo": "https://www.drhorton.com/-/media/drhorton/productcatalog/390-tampa/39237-towns-at-waterside/392370000-towns-at-waterside/1759/0057-6918-bayside-breeze-pl/001fl_tampanorth_drhorton_6unitth_scheme3.jpg?iar=1&sc=1&thn=1&w=425&rev=26fe28356d0a4d2aa60520d970a096d5&hash=807F265DC1DCEF9BAE70ABCD7B3B41D2",
+          "photos": [
+            "https://www.drhorton.com/-/media/drhorton/productcatalog/390-tampa/39237-towns-at-waterside/392370000-towns-at-waterside/1759/0057-6918-bayside-breeze-pl/001fl_tampanorth_drhorton_6unitth_scheme3.jpg?iar=1&sc=1&thn=1&w=425&rev=26fe28356d0a4d2aa60520d970a096d5&hash=807F265DC1DCEF9BAE70ABCD7B3B41D2"
           ]
         },
         {
@@ -6476,22 +6338,24 @@
       ],
       "lots": [
         {
-          "lot": "134",
-          "address": "31222 Paper Birch St",
+          "lot": "200",
+          "address": "31221 Midnight Sun Way",
           "plan": "",
           "price": 275000,
           "priceLabel": "$275,000",
           "beds": 3,
-          "homeSlug": "31222-paper-birch-street",
-          "sourceUrl": "https://www.drhorton.com/florida/tampa/wesley-chapel/towns-at-woodsdale/qmis/31222-paper-birch-street",
+          "homeSlug": "31221-midnight-sun-way",
+          "sourceUrl": "https://www.drhorton.com/florida/tampa/wesley-chapel/towns-at-woodsdale/qmis/31221-midnight-sun-way",
           "baths": "2.5",
-          "sqft": "1,464",
+          "sqft": "1,463",
           "story": "2",
           "garage": "1",
-          "photo": "https://www.drhorton.com/-/media/drhorton/productcatalog/784-tampa-north/39390-towns-at-woodsdale/393900000-towns-at-woodsdale-th/t20b/0080-31222-paper-birch-street/pearson_8_plex_ele_d_2.jpg?iar=1&sc=1&thn=1&w=425&rev=795f48d3f95e4d8aabc5818109635f3a&hash=CE7B0BE1AA1458CAE1BD09A85F4F3490",
+          "photo": "https://www.drhorton.com/-/media/drhorton/productcatalog/784-tampa-north/39390-towns-at-woodsdale/393900000-towns-at-woodsdale-th/t20a/0146-31221-midnight-sun-way/pearson_8_plex_ele_d_2.jpg?iar=1&sc=1&thn=1&w=425&rev=07a12cef438d420ea78ad73f95e16f57&hash=75D77B2E23FA3999718DACDC01202822",
           "photos": [
-            "https://www.drhorton.com/-/media/drhorton/productcatalog/784-tampa-north/39390-towns-at-woodsdale/393900000-towns-at-woodsdale-th/t20b/0080-31222-paper-birch-street/pearson_8_plex_ele_d_2.jpg?iar=1&sc=1&thn=1&w=425&rev=795f48d3f95e4d8aabc5818109635f3a&hash=CE7B0BE1AA1458CAE1BD09A85F4F3490"
-          ]
+            "https://www.drhorton.com/-/media/drhorton/productcatalog/784-tampa-north/39390-towns-at-woodsdale/393900000-towns-at-woodsdale-th/t20a/0146-31221-midnight-sun-way/pearson_8_plex_ele_d_2.jpg?iar=1&sc=1&thn=1&w=425&rev=07a12cef438d420ea78ad73f95e16f57&hash=75D77B2E23FA3999718DACDC01202822"
+          ],
+          "incentive": 16990,
+          "incentiveLabel": "(16,990)"
         },
         {
           "lot": "1",
@@ -6584,21 +6448,21 @@
           ]
         },
         {
-          "lot": "200",
-          "address": "31221 Midnight Sun Way",
+          "lot": "134",
+          "address": "31222 Paper Birch St",
           "plan": "",
           "price": 275000,
           "priceLabel": "$275,000",
           "beds": 3,
-          "homeSlug": "31221-midnight-sun-way",
-          "sourceUrl": "https://www.drhorton.com/florida/tampa/wesley-chapel/towns-at-woodsdale/qmis/31221-midnight-sun-way",
+          "homeSlug": "31222-paper-birch-street",
+          "sourceUrl": "https://www.drhorton.com/florida/tampa/wesley-chapel/towns-at-woodsdale/qmis/31222-paper-birch-street",
           "baths": "2.5",
-          "sqft": "1,463",
+          "sqft": "1,464",
           "story": "2",
           "garage": "1",
-          "photo": "https://www.drhorton.com/-/media/drhorton/productcatalog/784-tampa-north/39390-towns-at-woodsdale/393900000-towns-at-woodsdale-th/t20a/0146-31221-midnight-sun-way/pearson_8_plex_ele_d_2.jpg?iar=1&sc=1&thn=1&w=425&rev=07a12cef438d420ea78ad73f95e16f57&hash=75D77B2E23FA3999718DACDC01202822",
+          "photo": "https://www.drhorton.com/-/media/drhorton/productcatalog/784-tampa-north/39390-towns-at-woodsdale/393900000-towns-at-woodsdale-th/t20b/0080-31222-paper-birch-street/pearson_8_plex_ele_d_2.jpg?iar=1&sc=1&thn=1&w=425&rev=795f48d3f95e4d8aabc5818109635f3a&hash=CE7B0BE1AA1458CAE1BD09A85F4F3490",
           "photos": [
-            "https://www.drhorton.com/-/media/drhorton/productcatalog/784-tampa-north/39390-towns-at-woodsdale/393900000-towns-at-woodsdale-th/t20a/0146-31221-midnight-sun-way/pearson_8_plex_ele_d_2.jpg?iar=1&sc=1&thn=1&w=425&rev=07a12cef438d420ea78ad73f95e16f57&hash=75D77B2E23FA3999718DACDC01202822"
+            "https://www.drhorton.com/-/media/drhorton/productcatalog/784-tampa-north/39390-towns-at-woodsdale/393900000-towns-at-woodsdale-th/t20b/0080-31222-paper-birch-street/pearson_8_plex_ele_d_2.jpg?iar=1&sc=1&thn=1&w=425&rev=795f48d3f95e4d8aabc5818109635f3a&hash=CE7B0BE1AA1458CAE1BD09A85F4F3490"
           ]
         },
         {
@@ -6898,24 +6762,6 @@
       ],
       "lots": [
         {
-          "lot": "257",
-          "address": "11343 Curio Drive",
-          "plan": "",
-          "price": 420000,
-          "priceLabel": "$420,000",
-          "beds": 4,
-          "homeSlug": "11343-curio-drive",
-          "sourceUrl": "https://www.drhorton.com/florida/tampa/brooksville/waterford/qmis/11343-curio-drive",
-          "baths": "3.5",
-          "sqft": "2,836",
-          "story": "1",
-          "garage": "3",
-          "photo": "https://www.drhorton.com/-/media/drhorton/productcatalog/347-ocala/34790-waterford/347950000-waterford-60s-drh/2795/0011-11343-curio-drive/camden_d_new_colors.jpg?iar=1&sc=1&thn=1&w=425&rev=29c74c8c72154841ac3f61c370a56d6d&hash=C100ECB79109ADB3C785DDD75C1C854E",
-          "photos": [
-            "https://www.drhorton.com/-/media/drhorton/productcatalog/347-ocala/34790-waterford/347950000-waterford-60s-drh/2795/0011-11343-curio-drive/camden_d_new_colors.jpg?iar=1&sc=1&thn=1&w=425&rev=29c74c8c72154841ac3f61c370a56d6d&hash=C100ECB79109ADB3C785DDD75C1C854E"
-          ]
-        },
-        {
           "lot": "261",
           "address": "11389 Curio Drive",
           "plan": "",
@@ -6931,6 +6777,26 @@
           "photo": "https://www.drhorton.com/-/media/drhorton/productcatalog/347-ocala/34790-waterford/347950000-waterford-60s-drh/2795/0015-11389-curio-drive/camden_f.jpg?iar=1&sc=1&thn=1&w=425&rev=f58abd64571d495389a2caa43562d0f8&hash=18677798BE2405C60E9743697AA06154",
           "photos": [
             "https://www.drhorton.com/-/media/drhorton/productcatalog/347-ocala/34790-waterford/347950000-waterford-60s-drh/2795/0015-11389-curio-drive/camden_f.jpg?iar=1&sc=1&thn=1&w=425&rev=f58abd64571d495389a2caa43562d0f8&hash=18677798BE2405C60E9743697AA06154"
+          ],
+          "incentive": 58990,
+          "incentiveLabel": "(58,990)"
+        },
+        {
+          "lot": "257",
+          "address": "11343 Curio Drive",
+          "plan": "",
+          "price": 420000,
+          "priceLabel": "$420,000",
+          "beds": 4,
+          "homeSlug": "11343-curio-drive",
+          "sourceUrl": "https://www.drhorton.com/florida/tampa/brooksville/waterford/qmis/11343-curio-drive",
+          "baths": "3.5",
+          "sqft": "2,836",
+          "story": "1",
+          "garage": "3",
+          "photo": "https://www.drhorton.com/-/media/drhorton/productcatalog/347-ocala/34790-waterford/347950000-waterford-60s-drh/2795/0011-11343-curio-drive/camden_d_new_colors.jpg?iar=1&sc=1&thn=1&w=425&rev=29c74c8c72154841ac3f61c370a56d6d&hash=C100ECB79109ADB3C785DDD75C1C854E",
+          "photos": [
+            "https://www.drhorton.com/-/media/drhorton/productcatalog/347-ocala/34790-waterford/347950000-waterford-60s-drh/2795/0011-11343-curio-drive/camden_d_new_colors.jpg?iar=1&sc=1&thn=1&w=425&rev=29c74c8c72154841ac3f61c370a56d6d&hash=C100ECB79109ADB3C785DDD75C1C854E"
           ]
         },
         {
@@ -7333,6 +7199,26 @@
       ],
       "lots": [
         {
+          "lot": "169",
+          "address": "17251 English Chestnut Way",
+          "plan": "",
+          "price": 275000,
+          "priceLabel": "$275,000",
+          "beds": 3,
+          "homeSlug": "17251-english-chestnut-way",
+          "sourceUrl": "https://www.drhorton.com/florida/tampa/land-o-lakes/westwood/qmis/17251-english-chestnut-way",
+          "baths": "2.5",
+          "sqft": "1,463",
+          "story": "2",
+          "garage": "1",
+          "photo": "https://www.drhorton.com/-/media/drhorton/productcatalog/784-tampa-north/39448-westwood/394480000-westwood/t20a/0169-17251-english-chestnut-way/pearson_ele_d_ext_2_and_int_1_car_wide__driveway_cs_green_e1.jpg?iar=1&sc=1&thn=1&w=425&rev=1bbcf1799f8f47a299fda0941bcce5ba&hash=69D28CE79C0A00399599FF2237557B8D",
+          "photos": [
+            "https://www.drhorton.com/-/media/drhorton/productcatalog/784-tampa-north/39448-westwood/394480000-westwood/t20a/0169-17251-english-chestnut-way/pearson_ele_d_ext_2_and_int_1_car_wide__driveway_cs_green_e1.jpg?iar=1&sc=1&thn=1&w=425&rev=1bbcf1799f8f47a299fda0941bcce5ba&hash=69D28CE79C0A00399599FF2237557B8D"
+          ],
+          "incentive": 35990,
+          "incentiveLabel": "(35,990)"
+        },
+        {
           "lot": "256",
           "address": "17314 Spanish Oak Lp",
           "plan": "",
@@ -7351,24 +7237,6 @@
           ],
           "incentive": 29990,
           "incentiveLabel": "(29,990)"
-        },
-        {
-          "lot": "169",
-          "address": "17251 English Chestnut Way",
-          "plan": "",
-          "price": 275000,
-          "priceLabel": "$275,000",
-          "beds": 3,
-          "homeSlug": "17251-english-chestnut-way",
-          "sourceUrl": "https://www.drhorton.com/florida/tampa/land-o-lakes/westwood/qmis/17251-english-chestnut-way",
-          "baths": "2.5",
-          "sqft": "1,463",
-          "story": "2",
-          "garage": "1",
-          "photo": "https://www.drhorton.com/-/media/drhorton/productcatalog/784-tampa-north/39448-westwood/394480000-westwood/t20a/0169-17251-english-chestnut-way/pearson_ele_d_ext_2_and_int_1_car_wide__driveway_cs_green_e1.jpg?iar=1&sc=1&thn=1&w=425&rev=1bbcf1799f8f47a299fda0941bcce5ba&hash=69D28CE79C0A00399599FF2237557B8D",
-          "photos": [
-            "https://www.drhorton.com/-/media/drhorton/productcatalog/784-tampa-north/39448-westwood/394480000-westwood/t20a/0169-17251-english-chestnut-way/pearson_ele_d_ext_2_and_int_1_car_wide__driveway_cs_green_e1.jpg?iar=1&sc=1&thn=1&w=425&rev=1bbcf1799f8f47a299fda0941bcce5ba&hash=69D28CE79C0A00399599FF2237557B8D"
-          ]
         },
         {
           "lot": "164",
@@ -7860,24 +7728,24 @@
       ],
       "lots": [
         {
-          "lot": "27",
-          "address": "32611 Midsummer Night Ln",
+          "lot": "18",
+          "address": "32594 Midsummer Night Ln",
           "plan": "",
-          "price": 338000,
-          "priceLabel": "$338,000",
+          "price": 280000,
+          "priceLabel": "$280,000",
           "beds": 3,
-          "homeSlug": "32611-midsummer-night-lane",
-          "sourceUrl": "https://www.drhorton.com/florida/tampa/wesley-chapel/woodcreek-townhomes/qmis/32611-midsummer-night-lane",
+          "homeSlug": "32594-midsummer-night-lane",
+          "sourceUrl": "https://www.drhorton.com/florida/tampa/wesley-chapel/woodcreek-townhomes/qmis/32594-midsummer-night-lane",
           "baths": "2.5",
-          "sqft": "1,673",
+          "sqft": "1,464",
           "story": "2",
           "garage": "1",
-          "photo": "https://www.drhorton.com/-/media/drhorton/productcatalog/784-tampa-north/39327-woodcreek/393270000-woodcreek-th/1673/0027-32611-midsummer-night-lane/6_unit_th-addington-ballantyne-front-e1-gen3-elev.jpg?iar=1&sc=1&thn=1&w=425&rev=20326fe3a9e7425bb635616ed8d17306&hash=122A280338736404F653BF6CAF197B2E",
+          "photo": "https://www.drhorton.com/-/media/drhorton/productcatalog/390-tampa/39327-woodcreek/393270000-woodcreek-th/t20b/0046-32594-midsummer-night-lane/pearson_townhomes_ele_f_6_unit_1.jpg?iar=1&sc=1&thn=1&w=425&rev=622660486e4c461aaaf9351b48cc5ec1&hash=48A73B9F31D356C10698A0306BCD70A3",
           "photos": [
-            "https://www.drhorton.com/-/media/drhorton/productcatalog/784-tampa-north/39327-woodcreek/393270000-woodcreek-th/1673/0027-32611-midsummer-night-lane/6_unit_th-addington-ballantyne-front-e1-gen3-elev.jpg?iar=1&sc=1&thn=1&w=425&rev=20326fe3a9e7425bb635616ed8d17306&hash=122A280338736404F653BF6CAF197B2E"
+            "https://www.drhorton.com/-/media/drhorton/productcatalog/390-tampa/39327-woodcreek/393270000-woodcreek-th/t20b/0046-32594-midsummer-night-lane/pearson_townhomes_ele_f_6_unit_1.jpg?iar=1&sc=1&thn=1&w=425&rev=622660486e4c461aaaf9351b48cc5ec1&hash=48A73B9F31D356C10698A0306BCD70A3"
           ],
-          "incentive": 990,
-          "incentiveLabel": "(990)"
+          "incentive": 13490,
+          "incentiveLabel": "(13,490)"
         },
         {
           "lot": "17",
@@ -7895,24 +7763,6 @@
           "photo": "https://www.drhorton.com/-/media/drhorton/productcatalog/390-tampa/39327-woodcreek/393270000-woodcreek-th/t20a/0045-32586-midsummer-night-lane/pearson_townhomes_ele_f_6_unit_1.jpg?iar=1&sc=1&thn=1&w=425&rev=72cf89d563704ec2a08bf224c0351536&hash=CD88582F3B4077402C3300BC19082E85",
           "photos": [
             "https://www.drhorton.com/-/media/drhorton/productcatalog/390-tampa/39327-woodcreek/393270000-woodcreek-th/t20a/0045-32586-midsummer-night-lane/pearson_townhomes_ele_f_6_unit_1.jpg?iar=1&sc=1&thn=1&w=425&rev=72cf89d563704ec2a08bf224c0351536&hash=CD88582F3B4077402C3300BC19082E85"
-          ]
-        },
-        {
-          "lot": "18",
-          "address": "32594 Midsummer Night Ln",
-          "plan": "",
-          "price": 280000,
-          "priceLabel": "$280,000",
-          "beds": 3,
-          "homeSlug": "32594-midsummer-night-lane",
-          "sourceUrl": "https://www.drhorton.com/florida/tampa/wesley-chapel/woodcreek-townhomes/qmis/32594-midsummer-night-lane",
-          "baths": "2.5",
-          "sqft": "1,464",
-          "story": "2",
-          "garage": "1",
-          "photo": "https://www.drhorton.com/-/media/drhorton/productcatalog/390-tampa/39327-woodcreek/393270000-woodcreek-th/t20b/0046-32594-midsummer-night-lane/pearson_townhomes_ele_f_6_unit_1.jpg?iar=1&sc=1&thn=1&w=425&rev=622660486e4c461aaaf9351b48cc5ec1&hash=48A73B9F31D356C10698A0306BCD70A3",
-          "photos": [
-            "https://www.drhorton.com/-/media/drhorton/productcatalog/390-tampa/39327-woodcreek/393270000-woodcreek-th/t20b/0046-32594-midsummer-night-lane/pearson_townhomes_ele_f_6_unit_1.jpg?iar=1&sc=1&thn=1&w=425&rev=622660486e4c461aaaf9351b48cc5ec1&hash=48A73B9F31D356C10698A0306BCD70A3"
           ]
         },
         {
@@ -7967,6 +7817,24 @@
           "photo": "https://www.drhorton.com/-/media/drhorton/productcatalog/390-tampa/39327-woodcreek/393270000-woodcreek-th/t20b/0049-32606-midsummer-night-lane/pearson_townhomes_ele_f_6_unit_1.jpg?iar=1&sc=1&thn=1&w=425&rev=cc1c3215cca7493da1b3b63d1d6282b7&hash=C9BB39DB7777E518305B9D820D314764",
           "photos": [
             "https://www.drhorton.com/-/media/drhorton/productcatalog/390-tampa/39327-woodcreek/393270000-woodcreek-th/t20b/0049-32606-midsummer-night-lane/pearson_townhomes_ele_f_6_unit_1.jpg?iar=1&sc=1&thn=1&w=425&rev=cc1c3215cca7493da1b3b63d1d6282b7&hash=C9BB39DB7777E518305B9D820D314764"
+          ]
+        },
+        {
+          "lot": "27",
+          "address": "32611 Midsummer Night Ln",
+          "plan": "",
+          "price": 338000,
+          "priceLabel": "$338,000",
+          "beds": 3,
+          "homeSlug": "32611-midsummer-night-lane",
+          "sourceUrl": "https://www.drhorton.com/florida/tampa/wesley-chapel/woodcreek-townhomes/qmis/32611-midsummer-night-lane",
+          "baths": "2.5",
+          "sqft": "1,673",
+          "story": "2",
+          "garage": "1",
+          "photo": "https://www.drhorton.com/-/media/drhorton/productcatalog/784-tampa-north/39327-woodcreek/393270000-woodcreek-th/1673/0027-32611-midsummer-night-lane/6_unit_th-addington-ballantyne-front-e1-gen3-elev.jpg?iar=1&sc=1&thn=1&w=425&rev=20326fe3a9e7425bb635616ed8d17306&hash=122A280338736404F653BF6CAF197B2E",
+          "photos": [
+            "https://www.drhorton.com/-/media/drhorton/productcatalog/784-tampa-north/39327-woodcreek/393270000-woodcreek-th/1673/0027-32611-midsummer-night-lane/6_unit_th-addington-ballantyne-front-e1-gen3-elev.jpg?iar=1&sc=1&thn=1&w=425&rev=20326fe3a9e7425bb635616ed8d17306&hash=122A280338736404F653BF6CAF197B2E"
           ]
         }
       ],
